@@ -161,7 +161,7 @@ Alasan menang (bukan "paling pintar" — paling pendek + eskalasi paling logis-a
 - [x] main.py 2× byte-identik (sha256: e47e6c9becc77ceb5c1329bc953fbf526a260642e345a789879cea69bc77a4b6 — 4× run, tetap identik setelah edit)
 - [x] Revisi via edit (≥2 pesan write/edit, file final bukan 1× tulis) — main.py diedit (assert 1–280), README/BRIEF/CANDIDATES dikoreksi angka via edit
 - [ ] Kit check lolos (transcripts_present + transcripts_witnessed bila ada; thinking_reproduces ≥30%) — DILAKUKAN CHAT UTAMA saat bundle/submit (di luar tugas builder)
-- [ ] `git status` bersih, tanpa file kit ter-commit — dicek sebelum commit di bawah
+- [x] `git status` bersih, tanpa file kit ter-commit — bersih saat commit 6865c4f; file kit di dir terpisah
 - [x] BRIEF.md lengkap (semua seksi A–F terisi)
 - [x] CANDIDATES.md ada (bounty teks)
 - [ ] Masthead = jumlah TER-RENDER (news-image — hitung manual di gambar) — N/A (bounty teks)
